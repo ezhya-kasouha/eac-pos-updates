@@ -1,8 +1,8 @@
 {
     "version":  "2.7",
     "build":  12,
-    "signature":  "VH0Q/Xv5aaDqseOuj1AujPK0Cx1EtX6zsBiKYmNOVNcWfwVZHloQRBAeQsVTo1IIHPpWELHbaN/taTriFZLbhK5N0ioCrs4FYHqoA6fhJqW004IdVf36BkBn5jlXNy06sHY7HeVLIAu3iQvM2RA6GsOe/eLDnwIsQGQbvZvvZujj3zpqCIEadnCAIIAC0ANtOFcfWVyitHGADtsbXT4R1SsOz9u7tGGLSgkV4LF77UaQajOyAyyiY1UU5uFwdYZe5Ea/pdLdBQeXs4KZHqXsIDq7c5QPk1lsYScpdibXRHbInMTj0zuqz/twnkEI98N+NDlmyUxiEgNtyncB3kgoTw==",
-    "sha256":  "7eb22d45e9d11efc7a745739565fad2782b95c739de73fb16fc3db507bb83b87",
+    "signature":  "1FO4/ehJwPc3sS1nmaUyRzoLLG6m/pRyNc+TCxW2Bi/98V2d39vgwSG7SD0C+2QHBzEC2Y3fa++nC21Lvr3BBX5H8XjZuRrFiginHxIdIIc8x5Rz1aNCB5JRAKGW6eLh1ErTt5FXAQIiiD7+IhqQe9GFu/Etu6Oa165zXRLvzbGwJhiuNuR33paHP5XEaZKpHpGS0cHJ+9QgEHOw8Bwn1G1QKAPzN6HL9KmGU2xXc7Di9ZQZgDELwYU0eqLMDkbGJxYPdThOQ6rq1fYLtJKoeGrvCzePlN9pvBMya1coq/jP6NDGC9viqZ9325rCV2FMCZhnm3fA2FZ+Yzfx+ZAlPw==",
+    "sha256":  "a2acf44a48cbd1fc1e405c0fbbfa4bbfd3d3d97732a6e715d2fbc4bab62491bd",
     "url":  "https://raw.githubusercontent.com/ezhya-kasouha/eac-pos-updates/main/EAC-POS-2.7.zip",
-    "notes":  "Duplicate product ID no longer reloads the app or loses data"
+    "notes":  "Duplicate product ID rejected in purchase rows and inventory without reloading"
 }
