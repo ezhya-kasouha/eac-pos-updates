@@ -1,7 +1,7 @@
 {
-    "version":  "2.6",
-    "build":  23,
-    "url":  "https://raw.githubusercontent.com/ezhya-kasouha/eac-pos-updates/main/EAC-POS-Android-v2.6.apk",
-    "sha256":  "30d9303004ea880b5939ced128d07ba0703df4765c7a1f6b05ed30762c6183cc",
-    "notes":  "Owner-only bot commands; Arabic quick-convert labels and full-balance button; purchase and withdrawal fixes retained"
+    "version":  "2.7",
+    "build":  24,
+    "url":  "https://raw.githubusercontent.com/ezhya-kasouha/eac-pos-updates/main/EAC-POS-Android-v2.7.apk",
+    "sha256":  "79d7c5a472b9697a650dad475721c5bc6705980315b51f2ee6529010fab8447e",
+    "notes":  "Duplicate product ID rejected in purchases and inventory without reloading"
 }
